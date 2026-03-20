@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A beautiful AI Chat application powered by Google Gemini.">
+    <title>Gemini AI Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="app-background"></div>
+    <main class="chat-container">
+        <header class="chat-header">
+            <div class="header-info">
+                <h1>✨ Gemini Assistant</h1>
+                <p>Powered by gemini-2.5-flash</p>
+            </div>
+            <div class="status-indicator"></div>
+        </header>
+        
+        <div class="chat-messages" id="chatbox">
+            <div class="message bot-message">
+                <div class="message-content">
+                    Hi there! I am your AI assistant. How can I help you today?
+                </div>
+            </div>
+        </div>
+        
+        <div class="chat-input-area">
+            <input type="text" id="userInput" placeholder="Ask anything..." autocomplete="off" autofocus>
+            <button id="sendBtn" aria-label="Send Message" class="send-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2.01 21L23 12L2.01 3L2 10L17 12L2 14L2.01 21Z" fill="white"/>
+                </svg>
+            </button>
+        </div>
+    </main>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
